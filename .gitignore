@@ -1,0 +1,11 @@
+# dados grandes
+*.csv
+*.CSV
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
